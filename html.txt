@@ -1,0 +1,239 @@
+<! ---------------------Start of overview------------->
+
+HTML -Hyper text Markup Language
+Hyper text means text has the ability to link to the websites using the hyperlinks
+Markup Language means a language which uses the tags to Define elements within a doc
+
+Types of websites:
+    1. Static website
+    2. Dynamic website
+
+doctype-->
+head-->
+body-->
+
+Types of tags:
+    1. Paired tags
+    2. UnPaired tags
+
+Paired tags:
+    those tags Which have opening tag, as well as closing tag, it is called as the Paired Tags. Ex: <h1>...</h1>,<h2>...</h2>, p etc.
+
+UnPaired tags:
+    Those tags Which have only opening tag, it is called UnPaired tag. ex: img etc... and it is also called self-closing tag. 
+
+Element:
+    Opening and closing tags as well as Content inside it is called an element.
+
+Attribiutes:
+    It is used to provide extra information, about the tag. ex: src, alt
+
+Tags:
+<! ---------------------end of overview------------->
+
+<! ---------------------Start of Structural tags------------->
+1. Structural Tags:
+    <html> - Root element
+    <head> - Document head
+    <body> - Document body
+    <header> - Page header
+    <footer> - Page footer
+    <nav> - Navigation links
+    <main> - Main content
+    <section> - Section of content
+    <article> - Article content
+    <aside> - Sidebar content
+    <div> - Generic block container
+<! ---------------------end of Structural tags------------->
+
+<! ---------------------Start of Head tags------------->
+2. Metadata & Head Tags:
+    <title> - Document title
+    <meta> - Metadata
+    <link> - External resource link (CSS, favicon)
+    <base> - Base URL for relative links
+    <style> - Internal CSS
+    <script> - JavaScript code
+<! ---------------------end of Head tags------------->
+
+<! ---------------------Start of Table------------->
+3. Table Tags:
+    <table> - Table
+    <caption> - Table caption
+    <thead> - Table header group
+    <tbody> - Table body group
+    <tfoot> - Table footer group
+    <tr> - Table row
+    <th> - Table header cell
+    <td> - Table data cell
+    <col> - Column properties
+    <colgroup> - Group of columns
+<! ---------------------end of Table------------->
+
+<! ---------------------Start of list------------->
+
+4. List Tags:
+    <ul> - Unordered list
+    <ol> - Ordered list
+    <li> - List item
+    <dl> - Description list
+    <dt> - Description term
+    <dd> - Description detail
+
+<! ---------------------end of list------------->
+
+<! ---------------------Start of form------------->
+
+5. Form & Input Tags:
+    <form> - Form
+    <input> - Input field
+    <textarea> - Multi-line text input
+    <button> - Button
+    <select> - Drop-down list
+    <option> - Option in drop-down
+    <optgroup> - Group of options
+    <label> - Label for input
+    <fieldset> - Group related inputs
+    <legend> - Caption for fieldset
+    <datalist> - Predefined input options
+    <output> - Result of calculation
+
+Forms:
+    Forms are used to collect user input and send it to a server for processing.
+    The <form> tag defines an HTML form and can contain input elements like text fields, checkboxes, radio buttons, submit buttons, etc.
+    The 'action' attribute specifies where to send the form data when submitted.
+    The 'method' attribute specifies how to send the data (GET or POST).
+    Common form controls include <input>, <textarea>, <select>, <button>, <label>, <fieldset>, and <legend>.
+    Forms can be validated using HTML5 attributes (like required, pattern, min, max) or JavaScript.
+    Accessibility is improved by associating <label> elements with form controls.
+    Example:
+        <form action="/submit" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <input type="submit" value="Submit">
+        </form>
+
+    Input Types:
+        <input type="text"> - Single-line text input
+        <input type="password"> - Password input (masked)
+        <input type="email"> - Email address input
+        <input type="number"> - Numeric input
+        <input type="tel"> - Telephone number input
+        <input type="url"> - URL input
+        <input type="search"> - Search field
+        <input type="date"> - Date picker
+        <input type="time"> - Time picker
+        <input type="datetime-local"> - Date and time picker (local)
+        <input type="month"> - Month picker
+        <input type="week"> - Week picker
+        <input type="color"> - Color picker
+        <input type="file"> - File upload
+        <input type="checkbox"> - Checkbox (multiple selection)
+        <input type="radio"> - Radio button (single selection in group)
+        <input type="range"> - Slider for numeric value
+        <input type="hidden"> - Hidden input (not visible)
+        <input type="submit"> - Submit button
+        <input type="reset"> - Reset button
+        <input type="button"> - Generic button
+        <input type="image"> - Image button
+
+<! ---------------------end of form------------->
+
+6. Embedded Content Tags:
+    <img> - Image
+    <audio> - Audio content
+    <video> - Video content
+    <source> - Media source
+    <track> - Text tracks for media
+    <iframe> - Inline frame (embed content)
+    <embed> - Embedded external content
+    <object> - Embedded object
+    <param> - Parameters for object
+    <canvas> - Graphics drawing
+    <map> - Image map
+    <area> - Clickable area in image map
+    <picture> - Responsive images
+    <figcaption> - Caption for figure
+    <figure> - Figure with caption
+
+7. Interactive Tags:
+    <details> - Disclosure widget
+    <summary> - Summary for details
+    <dialog> - Dialog box
+    <menu> - Menu list
+    <menuitem> - Command in menu (obsolete)
+
+8. Scripting Tags:
+    <script> - JavaScript code
+    <noscript> - Fallback for no JS
+    <template> - Client-side template
+    
+
+9. Deprecated/Obsolete Tags (for reference):
+    <font> - Font style (obsolete)
+    <center> - Center content (obsolete)
+    <marquee> - Scrolling text (obsolete)
+    <applet> - Java applet (obsolete)
+    <acronym> - Acronym (obsolete)
+    <big> - Big text (obsolete)
+    <strike> - Strikethrough (obsolete)
+
+
+2. Text Formatting Tags:
+    <h1> to <h6> - Headings
+    <p> - Paragraph
+    <b> - Bold text
+    <strong> - Important text (bold)
+    <i> - Italic text
+    <em> - Emphasized text (italic)
+    <mark> - Marked/highlighted text
+    <small> - Smaller text
+    <del> - Deleted (strikethrough) text
+    <ins> - Inserted (underlined) text
+    <sub> - Subscript text
+    <sup> - Superscript text
+    <u> - Underlined text
+    <abbr> - Abbreviation
+    <code> - Inline code
+    <pre> - Preformatted text
+    <q> - Short inline quotation
+    <blockquote> - Section quoted from another source
+    <cite> - Citation for a source
+    <dfn> - Definition term
+    <s> - Strikethrough text
+    <kbd> - Keyboard input
+    <samp> - Sample output from a program
+    <var> - Variable in programming or math
+    <span> - Generic inline container
+
+3. Media Tags:
+    <img> - Image
+    <audio> - Audio content
+    <video> - Video content
+    <figure> - Figure with caption
+    <figcaption> - Caption for figure
+
+4. Link & Navigation Tags:
+    <a> - Anchor (hyperlink)
+    <nav> - Navigation section
+    <iframe> - Inline frame (embed content)
+
+5. Semantic Tags:
+    <header> - Header section
+    <footer> - Footer section
+    <main> - Main content
+    <section> - Section of content
+    <article> - Article content
+    <aside> - Sidebar content
+    <nav> - Navigation links
+
+6. Miscellaneous & Utility Tags:
+    <br> - Line break (self-closing)
+    <hr> - Horizontal rule (self-closing)
+    <bdo> - Bi-directional override
+    <time> - Date/time value
+
+Semantic elements:
+    A semantic element Clearly describes its meaning to both the browser and the developer.
+    Examples of non-semantic elements: <div> and <span> - Tells nothing about its content.
+    Examples of semantic elements: <img>, <table>, and <article> - Clearly defines its content.
